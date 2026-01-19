@@ -1,0 +1,5 @@
+---
+bool success
+int32 wall_count
+float32[] plane_coeffs   # [a,b,c,d, a,b,c,d ...]
+string message

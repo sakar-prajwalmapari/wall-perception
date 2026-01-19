@@ -1,0 +1,67 @@
+# ROS2 Build artifacts
+build/
+install/
+log/
+
+# Compiled Object files
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+
+# Compiled Dynamic libraries
+*.so.*
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# YOLO training outputs
+src/runs/*/
+/home/sakar04/ros2_ws/src/wall_segmentation_interfaces
+*.pt.backup
+
+# Large files
+*.zip
+*.avi
+*.mp4
+*.mov
+
+# Colcon
+COLCON_IGNORE
+
+# PCD files (optional - uncomment if you don't want to track large point cloud files)
+# *.pcd
+
+# Model weights (if large - uncomment if needed)
+# *.pt

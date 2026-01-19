@@ -1,0 +1,16 @@
+# Wall Detection Service Parameters
+
+wall_detection_service:
+  ros__parameters:
+    # Voxel grid downsampling parameters
+    voxel_leaf_size: 0.05  # meters
+    
+    # Normal estimation parameters
+    normal_radius_search: 0.2  # meters
+    
+    # Wall detection parameters
+    vertical_threshold: 0.8  # max abs(normal_z) for vertical surfaces
+    
+    # Region growing parameters
+    smoothness_threshold: 20.0  # degrees
+    min_cluster_size: 250  # minimum points per wall cluster

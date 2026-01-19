@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>wall_segmentation</name>
+  <version>0.0.0</version>
+  <description>Wall segmentation, reconstruction, and mapping</description>
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+
+  <maintainer email="you@email.com">Your Name</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>pcl_conversions</depend>
+  <depend>octomap</depend>
+</package>

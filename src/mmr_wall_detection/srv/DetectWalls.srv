@@ -1,0 +1,22 @@
+# Service definition for wall detection
+# Input can be either PointCloud2 or OccupancyGrid
+
+# Input: Point cloud data
+sensor_msgs/PointCloud2 input_cloud
+
+# Input: Occupancy grid (alternative to point cloud)
+nav_msgs/OccupancyGrid input_grid
+
+# Flag to indicate which input to use (true = use cloud, false = use grid)
+bool use_pointcloud
+
+---
+
+# Output: Array of detected walls
+
+# Wall information structure
+WallInfo[] walls
+
+# Processing status
+bool success
+string message
